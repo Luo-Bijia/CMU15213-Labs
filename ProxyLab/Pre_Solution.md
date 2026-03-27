@@ -24,7 +24,7 @@ _Honestly speaking_  虽然这次实验的核心在于网络编程，但感觉�
 
 原理大致就是如下啦：
 
-![Proxy0](..\images\Proxy0.jpg)
+![Proxy0](../images/Proxy0.jpg)
 
 能看出来  对于server来说  proxy其实也是一个特殊的client，而对于client来说  proxy又算一个“服务器”
 
@@ -38,7 +38,7 @@ _Honestly speaking_  虽然这次实验的核心在于网络编程，但感觉�
 
 - 这里我们要请求页面的服务器就是书上给的Tiny Web服务器，源码和动/静态内容放到了`tiny`文件夹下：
 
-  ![image-20240813162759223](..\images\image-20240813162759223.png)
+  ![image-20240813162759223](../images/image-20240813162759223.png)
 
 - 除了直接利用`./driver.sh`验证代理的正确性以外，还可以利用linux下的文件传输工具`curl -v --proxy`设置代理   就像telnet一样查看HTTP请求传输过程中的具体细节。
 
